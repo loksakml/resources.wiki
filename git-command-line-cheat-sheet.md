@@ -38,3 +38,4 @@
 
 
 
+Useful link: http://rogerdudler.github.io/git-guide/
