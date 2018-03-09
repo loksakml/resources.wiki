@@ -33,7 +33,7 @@
 `git fetch origin`
 `git reset --hard origin/master`
 ### Built-in git GUI
-gitk
+`gitk`
 
 
 
