@@ -29,6 +29,10 @@
 `git branch -d feature/US-0001`
 ### Pull the latest code from the remote branch that you branched off to your local branch
 `git pull`
+
+### To revert to a previous commit, ignoring any changes:
+`git reset --hard HEAD`
+(HEAD point to your local last commit)
 ### Drop all your local changes and commits, fetch the latest history from the server and point your local master branch at it 
 `git fetch origin`
 
