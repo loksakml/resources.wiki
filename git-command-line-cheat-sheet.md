@@ -33,6 +33,16 @@
 `git fetch origin`
 
 `git reset --hard origin/master`
+
+### Check you commit comments
+`git show`
+is the fastest to type, but shows you the diff as well.
+
+`git log -1`
+is fast and simple.
+
+`git log -1 --pretty=%B`
+if you need just the commit message and nothing else.
 ### Built-in git GUI
 `gitk`
 
